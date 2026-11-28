@@ -105,6 +105,12 @@
     ],
     "default_agent": "build",
     "agents": {
+        "title": {
+            "model": {
+                "providerID": "google-vertex",
+                "model": "deepseek-ai/deepseek-v4.1-flash-1017-maas"
+            }
+        },
         "chat": {
             "description": "General chat agent.",
             "mode": "primary",
