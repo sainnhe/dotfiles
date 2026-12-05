@@ -155,10 +155,6 @@
     ],
     "mcp": {
         "servers": {
-            "context7": {
-                "type": "remote",
-                "url": "https://mcp.context7.com/mcp"
-            },
             "github": {
                 "type": "remote",
                 "url": "https://api.githubcopilot.com/mcp/",
@@ -167,35 +163,21 @@
                     "Authorization": "Bearer {env:OPENCODE_GITHUB_PAT}"
                 }
             },
-            "yahoo-finance": {
-                "type": "local",
-                "command": [
-                    "uvx",
-                    "--from",
-                    "git+https://github.com/wshobson/maverick-mcp",
-                    "maverick-mcp",
-                    "--transport",
-                    "stdio"
-                ],
-                "timeout": {
-                    "startup": 120000
-                }
+            "context7": {
+                "type": "remote",
+                "url": "https://mcp.context7.com/mcp"
             },
-            "akshare": {
-                "type": "local",
-                "command": [
-                    "uvx",
-                    "--from",
-                    "aktools",
-                    "aktools-mcp"
-                ],
-                "timeout": {
-                    "startup": 120000
-                }
+            "deepwiki": {
+                "type": "remote",
+                "url": "https://mcp.deepwiki.com/mcp"
             },
             "rust": {
                 "type": "remote",
                 "url": "https://cratesio-mcp.fly.dev/"
+            },
+            "drawio": {
+                "type": "remote",
+                "url": "https://mcp.draw.io/mcp"
             }
         }
     },
