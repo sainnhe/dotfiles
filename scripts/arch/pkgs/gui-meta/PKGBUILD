@@ -1,7 +1,7 @@
 # Maintainer: Sainnhe Park <i@sainnhe.dev>
 pkgname=gui-meta
 pkgdesc='Meta package to install some GUI components'
-pkgver=2026.08.29
+pkgver=2026.12.06
 pkgrel=1
 arch=(any)
 url='https://www.sainnhe.dev/'
@@ -38,6 +38,8 @@ depends=(# Browsers
          aerion-bin
          # Gaming
          steam
+         # LLM
+         kelivo
          # Deepin Wine
          deepin-wine8-stable
          libcap
