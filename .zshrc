@@ -167,6 +167,7 @@ zcomp_init() {
     fi
 
     # Completion options
+    setopt complete_aliases      # Use completions registered for aliases themselves
     setopt menu_complete         # Insert the first match immediately on single Tab
     setopt auto_menu             # Show completion menu on successive Tab press
     setopt auto_list             # Automatically list choices on ambiguous completion
