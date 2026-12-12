@@ -78,11 +78,6 @@
             "effect": "allow"
         },
         {
-            "action": "websearch",
-            "resource": "*",
-            "effect": "allow"
-        },
-        {
             "action": "external_directory",
             "resource": "*",
             "effect": "ask"
@@ -131,9 +126,7 @@
             "target/**"
         ]
     },
-    "websearch": {
-        "provider": "random"
-    },
+    "websearch": false,
     "compaction": {
         "auto": true,
         "keep": {
@@ -178,6 +171,16 @@
             "drawio": {
                 "type": "remote",
                 "url": "https://mcp.draw.io/mcp"
+            },
+            "exa": {
+                "type": "remote",
+                "url": "https://mcp.exa.ai/mcp",
+                "oauth": false
+            },
+            "parallel": {
+                "type": "remote",
+                "url": "https://mcp.parallel.ai/mcp",
+                "oauth": false
             }
         }
     },

@@ -62,3 +62,14 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 - Don't Repeat Yourself (DRY): If two or more pieces of code are highly similar, extract and refactor them immediately to maintain an elegant code structure. However, do not create abstractions for single-use code.
 
 Solve the exact problem with the absolute minimum code required.
+
+## 5. Web Research
+
+**Pick one search provider per question. Never call both for the same query.**
+
+Two search MCPs are configured with overlapping scope:
+
+- `parallel_web_search` — default for current facts, "latest / what changed", lists, comparisons, and anything needing fresh, citable, structured results. Also reach for `parallel_image_search`, `parallel_decisions`, and `find_verticals` for their specific jobs.
+- `exa_web_search_exa` — use when the task is to read/understand page content, find "the ideal kind of page" semantically, or pull clean full text via `exa_web_fetch`.
+
+Switch providers only on real failure (error, empty, or clearly irrelevant results) - try the other once, don't retry both. Both search tools require an `objective` argument; `query` / `search_queries` alone will error.
