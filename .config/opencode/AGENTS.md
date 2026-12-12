@@ -65,11 +65,10 @@ Solve the exact problem with the absolute minimum code required.
 
 ## 5. Web Research
 
-**Pick one search provider per question. Never call both for the same query.**
+**Search with one provider; fetch only when excerpts are insufficient.**
 
-Two search MCPs are configured with overlapping scope:
-
-- `parallel_web_search` — default for current facts, "latest / what changed", lists, comparisons, and anything needing fresh, citable, structured results. Also reach for `parallel_image_search`, `parallel_decisions`, and `find_verticals` for their specific jobs.
-- `exa_web_search_exa` — use when the task is to read/understand page content, find "the ideal kind of page" semantically, or pull clean full text via `exa_web_fetch`.
-
-Switch providers only on real failure (error, empty, or clearly irrelevant results) - try the other once, don't retry both. Both search tools require an `objective` argument; `query` / `search_queries` alone will error.
+- Two search backends overlap; identify them by role, not name (names vary by MCP / Code Mode). "Fresh facts" (currently `parallel_web_search`): latest / what changed, lists, comparisons, citable structured results. "Semantic" (currently `exa_web_search_exa`): finding the ideal kind of page or reading full page content.
+- Same query: use one provider only, switch once on a real failure (error, empty, clearly off-topic). Different angles can share one call via `search_queries`.
+- Prefer answering from excerpts - cheapest path. Excerpts are insufficient only if truncated mid-sentence, title-only, or obvious boilerplate / paywall. Don't fetch every result; don't fetch the same URL twice.
+- Fetch a single known URL with the built-in `webfetch` by default (keep it enabled). Escalate to an MCP fetch only for a concrete reason: multiple URLs (one batched call), only part of a page (`objective`), or long documents in chunks. If the built-in returns empty / JS-shell / blocked, try one MCP fetch once.
+- Search tools require an `objective` argument; `query` / `search_queries` alone will error.
