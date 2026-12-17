@@ -3,7 +3,7 @@
     "update": "notify",
     "shell": "zsh",
     "username": "sainnhe",
-    "model": "google-vertex/deepseek-ai/deepseek-v4.1-flash-1017-maas",
+    "model": "deepinfra/deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "snapshots": true,
     "formatter": true,
     "permissions": [
@@ -102,8 +102,8 @@
     "agents": {
         "title": {
             "model": {
-                "providerID": "google-vertex",
-                "model": "deepseek-ai/deepseek-v4.1-flash-1017-maas"
+                "providerID": "google",
+                "model": "gemma-4-26b-a4b-it"
             }
         },
         "chat": {
