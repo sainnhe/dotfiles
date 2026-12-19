@@ -451,9 +451,9 @@ def build_serve_cmd(flags, is_high_vram: bool, avail_ram_mib: int) -> list[str]:
             sys.exit(1)
         model_args = [
             "--alias",
-            "meta-models/Muse-Glimmer-30B",
+            "meta-models/Muse-Glimmer-1.5-30B",
             "--hf-repo",
-            "unsloth/Muse-Glimmer-30B-GGUF:UD-Q4_K_XL",
+            "unsloth/Muse-Glimmer-1.5-30B-GGUF:UD-Q4_K_XL",
             "--spec-default",
         ]
     elif flags.model == "nemotron":
