@@ -45,7 +45,7 @@
         {
             "action": "grep",
             "resource": "*",
-            "effect": "ask"
+            "effect": "allow"
         },
         {
             "action": "shell",
