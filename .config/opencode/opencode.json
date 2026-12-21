@@ -65,7 +65,7 @@
         {
             "action": "skill",
             "resource": "*",
-            "effect": "ask"
+            "effect": "allow"
         },
         {
             "action": "question",
