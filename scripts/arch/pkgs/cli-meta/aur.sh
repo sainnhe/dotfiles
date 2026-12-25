@@ -2,4 +2,5 @@
 
 pikaur -S --asdeps \
         golangci-lint-bin \
-        pspg
+        pspg \
+        git-credential-manager-bin

@@ -130,3 +130,9 @@
 ; ; Need to set gpg program on windows
 ; [gpg]
 ;     program = "C:/Users/sainnhe/scoop/apps/gnupg/current/bin/gpg.exe"
+[credential]
+    helper = manager
+    credentialStore = gpg
+    msauthFlow = devicecode
+[credential "https://dev.azure.com"]
+    useHttpPath = true
