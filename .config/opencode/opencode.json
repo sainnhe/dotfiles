@@ -35,7 +35,7 @@
         {
             "action": "edit",
             "resource": "*",
-            "effect": "ask"
+            "effect": "allow"
         },
         {
             "action": "glob",
@@ -60,7 +60,7 @@
         {
             "action": "subagent",
             "resource": "*",
-            "effect": "ask"
+            "effect": "allow"
         },
         {
             "action": "skill",
@@ -174,87 +174,15 @@
             },
             "exa": {
                 "type": "remote",
-                "url": "https://mcp.exa.ai/mcp",
-                "oauth": false
+                "url": "https://mcp.exa.ai/mcp"
             },
             "parallel": {
                 "type": "remote",
-                "url": "https://mcp.parallel.ai/mcp",
-                "oauth": false
+                "url": "https://mcp.parallel.ai/mcp"
             }
         }
     },
     "providers": {
-        "tencent-cloud": {
-            "name": "Tencent Cloud",
-            "package": "@opencode/ai/providers/openai-compatible",
-            "settings": {
-                "baseURL": "https://tokenhub.tencentmaas.cn/v1"
-            },
-            "env": [
-                "TOKENHUB_API_KEY"
-            ],
-            "models": {
-                "deepseek-flash": {
-                    "modelID": "deepseek/deepseek-flash",
-                    "name": "Deepseek Flash",
-                    "family": "deepseek",
-                    "limit": {
-                        "context": 1048576
-                    },
-                    "body": {
-                        "temperature": 1.0,
-                        "top_p": 1.0
-                    },
-                    "cost": {
-                        "input": 2,
-                        "output": 8,
-                        "cache": {
-                            "read": 0.04
-                        }
-                    }
-                },
-                "kimi": {
-                    "modelID": "kimi-k3.1-pro",
-                    "name": "Kimi",
-                    "family": "kimi",
-                    "limit": {
-                        "context": 1048576
-                    },
-                    "body": {
-                        "temperature": 1.0,
-                        "top_p": 0.95
-                    },
-                    "cost": {
-                        "input": 13,
-                        "output": 68,
-                        "cache": {
-                            "read": 1.3,
-                            "write": 13
-                        }
-                    }
-                },
-                "hy": {
-                    "modelID": "hy4",
-                    "name": "Hy",
-                    "family": "hy",
-                    "limit": {
-                        "context": 1048576
-                    },
-                    "body": {
-                        "temperature": 0.9,
-                        "top_p": 1.0
-                    },
-                    "cost": {
-                        "input": 6,
-                        "output": 18,
-                        "cache": {
-                            "read": 0.3
-                        }
-                    }
-                }
-            }
-        },
         "local": {
             "name": "Local",
             "package": "@opencode/ai/providers/openai-compatible",
