@@ -9,13 +9,18 @@
     "permissions": [
         {
             "action": "read",
-            "resource": "*",
-            "effect": "allow"
+            "resource": "*.env",
+            "effect": "deny"
         },
         {
             "action": "read",
-            "resource": "*.env",
+            "resource": "*.env.*",
             "effect": "deny"
+        },
+        {
+            "action": "read",
+            "resource": "*.env.example",
+            "effect": "allow"
         },
         {
             "action": "read",
@@ -33,79 +38,31 @@
             "effect": "deny"
         },
         {
-            "action": "edit",
-            "resource": "*",
-            "effect": "allow"
-        },
-        {
-            "action": "glob",
-            "resource": "*",
-            "effect": "allow"
-        },
-        {
-            "action": "grep",
-            "resource": "*",
-            "effect": "allow"
-        },
-        {
             "action": "shell",
-            "resource": "*",
-            "effect": "ask"
-        },
-        {
-            "action": "shell",
-            "resource": "git remote *",
+            "resource": "sudo *",
             "effect": "deny"
-        },
-        {
-            "action": "subagent",
-            "resource": "*",
-            "effect": "allow"
-        },
-        {
-            "action": "skill",
-            "resource": "*",
-            "effect": "allow"
-        },
-        {
-            "action": "question",
-            "resource": "*",
-            "effect": "allow"
-        },
-        {
-            "action": "webfetch",
-            "resource": "*",
-            "effect": "allow"
-        },
-        {
-            "action": "websearch",
-            "resource": "*",
-            "effect": "allow"
-        },
-        {
-            "action": "generate_image",
-            "resource": "*",
-            "effect": "allow"
         },
         {
             "action": "external_directory",
             "resource": "*",
-            "effect": "ask"
+            "effect": "deny"
         },
         {
-            "action": "opencode_list_mcp_resources",
-            "resource": "*",
+            "action": "external_directory",
+            "resource": "/tmp/*",
             "effect": "allow"
         },
         {
-            "action": "opencode_read_mcp_resource",
-            "resource": "*",
+            "action": "external_directory",
+            "resource": "/private/tmp/*",
             "effect": "allow"
-        },
+        }
+    ],
+    "policies": [
         {
-            "action": "execute",
-            "resource": "*",
-            "effect": "ask"
+            "action": "tool.use",
+            "resource": "shell:sudo *",
+            "effect": "deny"
         }
     ],
     "default_agent": "build",
