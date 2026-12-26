@@ -106,7 +106,7 @@
     "commands": {
         "review-diff": {
             "description": "Review the git diff",
-            "template": "Review the staged and unstaged diff in this directory, following the \"Agent Behavioral Guidelines\". Flag potential bugs and bad smells. Report as file:line + severity + fix."
+            "template": "Review the staged and unstaged diff in this directory, following the \"Agent Behavioral Guidelines\". Flag potential bugs and bad smells. Report as file:line + severity + fix. When suggesting fixes, do not add defensive checks or constraints for branches that are practically unreachable — prefer keeping the code simple and concise."
         }
     },
     "instructions": [
