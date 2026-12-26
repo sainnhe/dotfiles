@@ -106,7 +106,7 @@
     "commands": {
         "review-diff": {
             "description": "Review the git diff",
-            "template": "Review the git diff under current directory, including both staged and unstaged changes."
+            "template": "Review the staged and unstaged diff in this directory, following the \"Agent Behavioral Guidelines\". Flag potential bugs and bad smells. Report as file:line + severity + fix."
         }
     },
     "instructions": [
