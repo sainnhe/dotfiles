@@ -1,1 +1,2 @@
 export OPENCODE_GITHUB_PAT=
+export EXA_API_KEY=

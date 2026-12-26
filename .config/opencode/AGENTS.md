@@ -62,13 +62,3 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 - Don't Repeat Yourself (DRY): If two or more pieces of code are highly similar, extract and refactor them immediately to maintain an elegant code structure. However, do not create abstractions for single-use code.
 
 Solve the exact problem with the absolute minimum code required.
-
-## 5. Web Research
-
-**Search with one provider; fetch only when excerpts are insufficient.**
-
-- Two search backends overlap; identify them by role, not name (names vary by MCP / Code Mode). "Fresh facts" (currently `parallel_web_search`): latest / what changed, lists, comparisons, citable structured results. "Semantic" (currently `exa_web_search_exa`): finding the ideal kind of page or reading full page content.
-- Same query: use one provider only, switch once on a real failure (error, empty, clearly off-topic). Different angles can share one call via `search_queries`.
-- Prefer answering from excerpts - cheapest path. Excerpts are insufficient only if truncated mid-sentence, title-only, or obvious boilerplate / paywall. Don't fetch every result; don't fetch the same URL twice.
-- Fetch a single known URL with the built-in `webfetch` by default (keep it enabled). Escalate to an MCP fetch only for a concrete reason: multiple URLs (one batched call), only part of a page (`objective`), or long documents in chunks. If the built-in returns empty / JS-shell / blocked, try one MCP fetch once.
-- Search tools require an `objective` argument; `query` / `search_queries` alone will error.
